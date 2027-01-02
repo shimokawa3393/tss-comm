@@ -5,11 +5,11 @@ Learning space communication by doing: receive weather-satellite signals, then w
 
 ## Plan / 進め方
 
-| Phase | Goal | 中身 |
-|---|---|---|
-| 3-1 | Receive satellite signals | 衛星の電波を受ける |
-| 3-2 | Decide what to send over a very slow link | 細い通信で何を送るかを決める |
-| 3-3 | Match link calculations with measurements | 計算と実測を突き合わせる |
+| Phase | Goal | 中身 | Status / 状態 |
+|---|---|---|---|
+| 3-1 | Receive satellite signals | 衛星の電波を受ける | In progress: pass prediction and decoding practice done, no reception of my own yet / 進行中。通過時刻の計算と、録音を写真に戻す練習は済。自分ではまだ受けていない |
+| 3-2 | Decide what to send over a very slow link | 細い通信で何を送るかを決める | Not started / これから |
+| 3-3 | Match link calculations with measurements | 計算と実測を突き合わせる | Not started / これから |
 
 ## 3-1: Pass prediction / 通過時刻の計算
 
